@@ -9,6 +9,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Cinzel:wght@500;600&family=Cinzel+Decorative:wght@700&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+
+<!-- NEMO: search, social and privacy-aware visitor analytics -->
+<meta property="og:title" content="Miami Roosters — A Coloring Book">
+<meta property="og:description" content="Miami Roosters: A Coloring Book. They own this city, we just drew them — flamingos in sunglasses, gators in Art Deco, and roosters who&#39;ve never met a stressful moment. Browse, download, and print.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Miami Roosters">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Miami Roosters — A Coloring Book">
+<meta name="twitter:description" content="Miami Roosters: A Coloring Book. They own this city, we just drew them — flamingos in sunglasses, gators in Art Deco, and roosters who&#39;ve never met a stressful moment. Browse, download, and print.">
+<script>
+/* Anonymous page analytics; honour browser privacy preferences. */
+(function () {
+  if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return;
+  window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', function(event) {
+    try { var u = new URL(event.url); return Object.assign({}, event, {url: u.origin + u.pathname}); }
+    catch (_) { return null; }
+  });
+  var s = document.createElement('script'); s.defer = true; s.src = '/_vercel/insights/script.js'; document.head.appendChild(s);
+})();
+</script>
 </head>
 <body>
 
